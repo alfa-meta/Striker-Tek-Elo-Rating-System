@@ -2,7 +2,7 @@
 
 from fastapi import FastAPI
 
-from elo_controller import router as elo_router
+from Controllers.elo_controller import router as elo_router
 
 app = FastAPI()
 

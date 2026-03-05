@@ -2,8 +2,8 @@
 
 from fastapi import APIRouter
 
-from elo_requests import EloUpdateRequest, EloUpdateResponse
-from rating_calculator_service import RatingCalculatorService
+from DTOs.Requests.elo_requests import EloUpdateRequest, EloUpdateResponse
+from Services.rating_calculator_service import RatingCalculatorService
 
 router = APIRouter()
 
